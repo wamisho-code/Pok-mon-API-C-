@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "rsSbQzeNwUGkwBDafBgrMdPSYFbdG2kKhyJ0BN+21nI=",
+  "Source": "PokemonMiniApi",
+  "BasePath": "_content/PokemonMiniApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
