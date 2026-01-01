@@ -1,12 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "rsSbQzeNwUGkwBDafBgrMdPSYFbdG2kKhyJ0BN+21nI=",
-  "Source": "PokemonMiniApi",
-  "BasePath": "_content/PokemonMiniApi",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
-}
+{"Version":1,"Hash":"LKbRiJjCy2mO3jPs1sToucJfKdYlqiQa95v1lIZ+Oew=","Source":"PokemonMiniApi","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}

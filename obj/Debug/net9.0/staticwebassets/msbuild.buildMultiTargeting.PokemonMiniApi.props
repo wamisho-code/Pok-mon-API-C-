@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\PokemonMiniApi.props" />
-</Project>

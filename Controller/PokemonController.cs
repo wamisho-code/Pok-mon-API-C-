@@ -1,9 +1,14 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using PokemonMiniApi.dto;
 using PokemonMiniApi.Service;
 
 namespace PokemonMiniApi.Controller;
-[ApiController]
+
 [Route("pokemon")]
+[Authorize] 
+[ApiController] 
+[Route("api/[controller]")] 
 public class PokemonController:ControllerBase
 {
     private PokemonService pokemonService;
@@ -13,7 +18,7 @@ public class PokemonController:ControllerBase
     }
     
     [HttpGet]
-    public ActionResult<List<Pokemon>> getPokemons()
+    public ActionResult<List<ResponseDto>> getPokemons()
     {
         return Ok(pokemonService.getPokemons());
     }
@@ -24,10 +29,11 @@ public class PokemonController:ControllerBase
         var p = pokemonService.getPokemon(name);   
         return p is null ? NotFound() : Ok(p);
     }
-
+    [Authorize]
     [HttpPost("/add")]
-    public ActionResult<string> addPokemon(Pokemon pokemon)
+    public ActionResult<string> addPokemon(PokemonDto pokemondto)
     {
+        var pokemon = new Pokemon(pokemondto.Name);
         return Ok(pokemonService.addPokemon(pokemon));
     }
     [HttpPut("train/{id}/{name}/{amount}")]
